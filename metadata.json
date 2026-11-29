@@ -1,0 +1,8 @@
+{
+  "name": "MediQueue — Smart Hospital Management System",
+  "description": "Smart Hospital Management System with live priority-based token queue, online appointment booking, QR check-in, role-based dashboards, digital prescriptions, billing, and real-time display board.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
